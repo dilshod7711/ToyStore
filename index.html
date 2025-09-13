@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toy Store</title>
+    <link rel="icon" href="./bear.png" type="image/x-icon" sizes="32x32" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <style>
+      @font-face {
+        font-family: Varela;
+        src: url(./VarelaRound-Regular.ttf);
+      }
+      @font-face {
+        font-family: OpenSans;
+        src: url(./static/OpenSans-Regular.ttf);
+      }
+      body {
+        font-family: Varela;
+      }
+    </style>
+  </head>
+  <body class="bg-[#F8F8F8]">
+    <header>
+      <div class="bg-[#A5C926] h-[35px]">
+        <div class="max-w-[1200px] mx-auto">
+          <div class="flex justify-between items-center h-[35px]">
+            <div class="flex gap-[20px]">
+              <p class="text-[10px] text-[#FFFFFF]">Call Us: +1 213 974-5898</p>
+              <p class="text-[10px] text-[#FFFFFF]">
+                Email:toystore@template.com
+              </p>
+            </div>
+            <div class="flex gap-[10px]">
+              <img class="w-[28px] h-[28px]" src="./imgs/tw.svg" alt="" />
+              <img class="w-[28px] h-[28px]" src="./imgs/fc.svg" alt="" />
+              <img class="w-[28px] h-[28px]" src="./imgs/in.svg" alt="" />
+              <img class="w-[28px] h-[28px]" src="./imgs/pn.svg" alt="" />
+              <img class="w-[28px] h-[28px]" src="./imgs/yu.svg" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav>
+        <div class="max-w-[1200px] mx-auto">
+          <div class="flex justify-between items-center h-[72px]">
+            <div class="flex gap-[40px]">
+              <img src="./imgs/ToyStore.svg" alt="" />
+              <a class="text-[#111111] text-[14px] font-[OpenSans]" href=""
+                >Catalog</a
+              >
+              <a class="text-[#111111] text-[14px] font-[OpenSans]" href=""
+                >Delivery</a
+              >
+              <a class="text-[#111111] text-[14px] font-[OpenSans]" href=""
+                >About</a
+              >
+              <a class="text-[#111111] text-[14px] font-[OpenSans]" href=""
+                >Contacts</a
+              >
+            </div>
+            <div class="flex gap-[10px] items-center">
+              <p
+                class="text-[#111111] text-[13px] font-[OpenSans] cursor-pointer"
+              >
+                Cart
+              </p>
+              <img class="cursor-pointer" src="./imgs/s.svg" alt="" />
+              <img class="cursor-pointer" src="./imgs/o.svg" alt="" />
+            </div>
+          </div>
+        </div>
+      </nav>
+      <div
+        class="bg-[url(./imgs/bg.png)] bg-cover bg-center bg-no-repeat h-[640px] py-[180px]"
+      >
+        <div
+          class="w-[570px] h-[308px] mx-auto bg-[#FFFFFF] rounded-[16px] flex flex-col gap-[20px] items-center justify-center"
+        >
+          <h6 class="text-[#A5C926] text-[13px] font-[OpenSans]">
+            Say Hello to ToyStore!
+          </h6>
+          <h1
+            class="max-w-[436px] text-center text-[#111111] text-[40px] font-[Varela]"
+          >
+            Free Ecommerce Template for Webflow
+          </h1>
+          <button
+            class="w-[153px] h-[48px] rounded-[24px] bg-[#A5C926] text-[#FFFFFF] text-[14px] font-[OpenSans] cursor-pointer"
+          >
+            Open Catalog
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="mt-[100px]">
+        <div class="max-w-[1200px] mx-auto">
+          <div class="flex gap-[20px]">
+            <div
+              class="w-[570px] h-[188px] rounded-[16px] bg-[#FFC12C] relative"
+              data-aos="fade-right"
+              data-aos-duration="1200"
+            >
+              <img
+                class="absolute top-[-55px] left-[10px]"
+                src="./imgs/bear.svg"
+                alt=""
+                data-aos="zoom-in"
+                data-aos-delay="300"
+              />
+              <div
+                class="absolute top-[50px] left-[250px] flex flex-col gap-[15px] justify-center"
+                data-aos="fade-up"
+                data-aos-delay="500"
+              >
+                <h3
+                  class="text-[28px] text-[#FFFFFF] font-[Varela]"
+                  data-aos="fade-down"
+                  data-aos-delay="600"
+                >
+                  Stuffed Animals
+                </h3>
+                <button
+                  class="w-[112px] h-[40px] rounded-[20px] bg-[#FFFFFF] text-[#111111] text-[13px] font-[OpenSans] cursor-pointer hover:scale-105 transition-transform"
+                  data-aos="flip-left"
+                  data-aos-delay="800"
+                >
+                  Shop Now
+                </button>
+              </div>
+            </div>
+
+            <div
+              class="w-[570px] h-[188px] rounded-[16px] bg-[#FB416B] relative"
+              data-aos="fade-left"
+              data-aos-duration="1200"
+            >
+              <div
+                class="absolute top-[50px] left-[130px] flex flex-col gap-[15px] justify-center items-center"
+                data-aos="fade-up"
+                data-aos-delay="400"
+              >
+                <h3
+                  class="text-[28px] text-[#FFFFFF] font-[Varela]"
+                  data-aos="fade-down"
+                  data-aos-delay="600"
+                >
+                  Wooden Toys
+                </h3>
+                <button
+                  class="w-[112px] h-[40px] rounded-[20px] bg-[#FFFFFF] text-[#111111] text-[13px] ml-[80px] font-[OpenSans] cursor-pointer hover:scale-105 transition-transform"
+                  data-aos="flip-right"
+                  data-aos-delay="800"
+                >
+                  Shop Now
+                </button>
+              </div>
+              <img
+                class="absolute top-[-50px] left-[340px]"
+                src="./imgs/5.svg"
+                alt=""
+                data-aos="zoom-in"
+                data-aos-delay="300"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="mt-[100px]">
+        <div class="max-w-[1200px] mx-auto">
+          <div class="flex justify-between items-center" data-aos="fade-down">
+            <h3 class="text-[#111111] text-[28px] font-[Varela]">
+              Stuffed Animals
+            </h3>
+            <button
+              class="flex gap-[10px] text-[#111111] text-[13px] font-[OpenSans] items-center mx-[30px] cursor-pointer hover:text-[#A5C926] transition"
+              data-aos="fade-left"
+            >
+              See All Toys
+              <img
+                class="w-[12px] cursor-pointer"
+                src="./imgs/arow.svg"
+                alt=""
+              />
+            </button>
+          </div>
+
+          <img
+            class="mt-[20px]"
+            src="./imgs/Rectangle.svg"
+            alt=""
+            data-aos="zoom-in"
+          />
+
+          <div class="mt-[50px] flex gap-[30px] flex-wrap justify-center">
+            <div
+              class="w-[270px] h-[328px] rounded-[16px] bg-white border border-[#E5E5E5] flex flex-col gap-[20px] items-center justify-center shadow-sm hover:shadow-xl hover:scale-105 transition duration-300"
+              data-aos="zoom-in"
+              data-aos-delay="100"
+            >
+              <div><img src="./imgs/b.png" alt="Teddy Bear" /></div>
+              <div class="flex flex-col gap-[10px] items-center">
+                <h2 class="text-[#111111] text-[14px] font-[Varela]">
+                  Teddy Bear
+                </h2>
+                <button
+                  class="h-[24px] rounded-[12px] bg-[#A5C926] text-white text-[12px] font-[OpenSans] px-[10px] cursor-pointer"
+                >
+                  $ 30.00 USD
+                </button>
+              </div>
+            </div>
+
+            <div
+              class="w-[270px] h-[328px] rounded-[16px] bg-white border border-[#E5E5E5] flex flex-col gap-[20px] items-center justify-center shadow-sm hover:shadow-xl hover:scale-105 transition duration-300"
+              data-aos="zoom-in"
+              data-aos-delay="200"
+            >
+              <div><img src="./imgs/IMAGE (3).png" alt="Mega Plush Toy" /></div>
+              <div class="flex flex-col gap-[10px] items-center">
+                <h2 class="text-[#111111] text-[14px] font-[Varela]">
+                  Mega Plush Toy
+                </h2>
+                <button
+                  class="h-[24px] rounded-[12px] bg-[#A5C926] text-white text-[12px] font-[OpenSans] px-[10px] cursor-pointer"
+                >
+                  $ 38.00 USD
+                </button>
+              </div>
+            </div>
+
+            <div
+              class="w-[270px] h-[328px] rounded-[16px] bg-white border border-[#E5E5E5] flex flex-col gap-[20px] items-center justify-center shadow-sm hover:shadow-xl hover:scale-105 transition duration-300"
+              data-aos="zoom-in"
+              data-aos-delay="300"
+            >
+              <div><img src="./imgs/IMAGE (4).png" alt="Cute Dog" /></div>
+              <div class="flex flex-col gap-[10px] items-center">
+                <h2 class="text-[#111111] text-[14px] font-[Varela]">
+                  Cute Dog
+                </h2>
+                <button
+                  class="h-[24px] rounded-[12px] bg-[#A5C926] text-white text-[12px] font-[OpenSans] px-[10px] cursor-pointer"
+                >
+                  $ 24.00 USD
+                </button>
+              </div>
+            </div>
+
+            <div
+              class="w-[270px] h-[328px] rounded-[16px] bg-white border border-[#E5E5E5] flex flex-col gap-[20px] items-center justify-center shadow-sm hover:shadow-xl hover:scale-105 transition duration-300"
+              data-aos="zoom-in"
+              data-aos-delay="400"
+            >
+              <div><img src="./imgs/IMAGE (5).png" alt="Little Friend" /></div>
+              <div class="flex flex-col gap-[10px] items-center">
+                <h2 class="text-[#111111] text-[14px] font-[Varela]">
+                  Little Friend
+                </h2>
+                <button
+                  class="h-[24px] rounded-[12px] bg-[#A5C926] text-white text-[12px] font-[OpenSans] px-[10px] cursor-pointer"
+                >
+                  $ 27.00 USD
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mt-[100px]">
+        <div class="max-w-[1200px] mx-auto">
+          <div
+            class="flex justify-between"
+            data-aos="fade-down"
+            data-aos-duration="800"
+          >
+            <h3 class="text-[#111111] text-[28px] font-[Varela]">
+              Wooden Toys
+            </h3>
+            <button
+              class="flex gap-[10px] text-[#111111] text-[13px] font-[OpenSans] items-center mx-[30px] cursor-pointer"
+              data-aos="fade-left"
+              data-aos-duration="1000"
+            >
+              See All Toys
+              <img
+                class="w-[12px] cursor-pointer"
+                src="./imgs/arow.svg"
+                alt=""
+              />
+            </button>
+          </div>
+
+          <img
+            class="mt-[20px]"
+            src="./imgs/Rectangle.svg"
+            alt=""
+            data-aos="zoom-in"
+            data-aos-duration="1000"
+          />
+
+          <div class="mt-[50px] flex gap-[30px] flex-wrap justify-center">
+            <div
+              class="w-[270px] h-[328px] rounded-[16px] bg-[#FFFFFF] border-[1px] border-[#E5E5E5] flex flex-col gap-[20px] items-center justify-center"
+              data-aos="fade-up"
+              data-aos-duration="800"
+              data-aos-delay="100"
+            >
+              <div>
+                <img src="./imgs/IMAGE (6).png" alt="" />
+              </div>
+              <div class="flex flex-col gap-[10px] items-center justify-center">
+                <h2 class="text-[#111111] text-[14px] font-[Varela]">
+                  Happy Flower
+                </h2>
+                <button
+                  class="h-[24px] rounded-[12px] bg-[#A5C926] text-[#FFFFFF] text-[12px] font-[OpenSans] px-[10px] cursor-pointer"
+                >
+                  $ 38.00 USD
+                </button>
+              </div>
+            </div>
+
+            <div
+              class="w-[270px] h-[328px] rounded-[16px] bg-[#FFFFFF] border-[1px] border-[#E5E5E5] flex flex-col gap-[20px] items-center justify-center"
+              data-aos="fade-up"
+              data-aos-duration="800"
+              data-aos-delay="200"
+            >
+              <div>
+                <img src="./imgs/IMAGE (7).png" alt="" />
+              </div>
+              <div class="flex flex-col gap-[10px] items-center justify-center">
+                <h2 class="text-[#111111] text-[14px] font-[Varela]">
+                  Lift Machine
+                </h2>
+                <button
+                  class="h-[24px] rounded-[12px] bg-[#A5C926] text-[#FFFFFF] text-[12px] font-[OpenSans] px-[10px] cursor-pointer"
+                >
+                  $ 24.00 USD
+                </button>
+              </div>
+            </div>
+
+            <div
+              class="w-[270px] h-[328px] rounded-[16px] bg-[#FFFFFF] border-[1px] border-[#E5E5E5] flex flex-col gap-[20px] items-center justify-center"
+              data-aos="fade-up"
+              data-aos-duration="800"
+              data-aos-delay="300"
+            >
+              <div>
+                <img src="./imgs/IMAGE (8).png" alt="" />
+              </div>
+              <div class="flex flex-col gap-[10px] items-center justify-center">
+                <h2 class="text-[#111111] text-[14px] font-[Varela]">
+                  Wooden Camera
+                </h2>
+                <button
+                  class="h-[24px] rounded-[12px] bg-[#A5C926] text-[#FFFFFF] text-[12px] font-[OpenSans] px-[10px] cursor-pointer"
+                >
+                  $ 32.00 USD
+                </button>
+              </div>
+            </div>
+
+            <div
+              class="w-[270px] h-[328px] rounded-[16px] bg-[#FFFFFF] border-[1px] border-[#E5E5E5] flex flex-col gap-[20px] items-center justify-center"
+              data-aos="fade-up"
+              data-aos-duration="800"
+              data-aos-delay="400"
+            >
+              <div>
+                <img src="./imgs/IMAGE (9).png" alt="" />
+              </div>
+              <div class="flex flex-col gap-[10px] items-center justify-center">
+                <h2 class="text-[#111111] text-[14px] font-[Varela]">
+                  Little Rabbit
+                </h2>
+                <button
+                  class="h-[24px] rounded-[12px] bg-[#A5C926] text-[#FFFFFF] text-[12px] font-[OpenSans] px-[10px] cursor-pointer"
+                >
+                  $ 16.00 USD
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="relative mt-[100px] h-[464px] bg-[url('./imgs/br.png')] bg-no-repeat bg-cover bg-center bg-[#A5C926]"
+      >
+        <div class="absolute inset-0 bg-black/40"></div>
+
+        <div class="relative max-w-[1200px] mx-auto z-10">
+          <div
+            class="flex flex-col gap-[20px] items-center justify-center pt-[100px]"
+          >
+            <h2
+              class="text-white text-[13px] font-[OpenSans]"
+              data-aos="fade-down"
+              data-aos-duration="800"
+            >
+              About The Shop
+            </h2>
+
+            <h1
+              class="text-white text-[36px] font-[Varela]"
+              data-aos="zoom-in"
+              data-aos-duration="1000"
+              data-aos-delay="200"
+            >
+              Watch Our Story
+            </h1>
+
+            <p
+              class="max-w-[718px] text-white text-[14px] font-[OpenSans] text-center"
+              data-aos="fade-up"
+              data-aos-duration="1000"
+              data-aos-delay="400"
+            >
+              There is no magic formula to write perfect ad copy. It is based on
+              a number of factors, including ad placement, demographic, even the
+              consumer’s mood.
+            </p>
+
+            <img
+              class="cursor-pointer"
+              src="./imgs/play.svg"
+              alt=""
+              data-aos="zoom-in"
+              data-aos-duration="800"
+              data-aos-delay="600"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="mt-[100px]">
+        <div class="max-w-[1200px] mx-auto">
+          <div
+            class="flex flex-col gap-[20px] items-center justify-center"
+            data-aos="fade-down"
+            data-aos-duration="1000"
+          >
+            <h6 class="text-[#A5C926] text-[13px] font-[OpenSans]">
+              Made for Webflow
+            </h6>
+            <h1
+              class="max-w-[447px] text-[#111111] text-[31px] font-[Varela] text-center"
+            >
+              Simple & Colorful Ecommerce Template for Your Business
+            </h1>
+          </div>
+
+          <div class="flex justify-between mt-[100px] items-center">
+            <div
+              class="flex flex-col gap-[20px]"
+              data-aos="fade-right"
+              data-aos-duration="1000"
+            >
+              <h1 class="text-[#111111] text-[31px] font-[Varela] pb-[10px]">
+                Available for FREE!
+              </h1>
+              <div
+                class="border-b-[3px] border-[#A5C926] w-[70px]"
+                data-aos="zoom-in"
+                data-aos-delay="200"
+              ></div>
+
+              <p
+                class="text-[#999999] text-[14px] font-[OpenSans] max-w-[451px] mt-[20px]"
+                data-aos="fade-up"
+                data-aos-delay="400"
+              >
+                A successful marketing plan relies heavily on the pulling-power
+                of advertising copy. Writing result-oriented ad copy is
+                difficult, as it must appeal to, entice, and convince consumers
+                to take action. There is no magic formula to write perfect ad
+                copy
+              </p>
+              <button
+                class="w-[145px] h-[48px] rounded-[24px] bg-[#A5C926] text-[#FFFFFF] text-[14px] font-[OpenSans] mt-[10px] cursor-pointer"
+                data-aos="zoom-in"
+                data-aos-delay="600"
+              >
+                GET IT NOW!
+              </button>
+            </div>
+
+            <div data-aos="fade-left" data-aos-duration="1000">
+              <img src="./imgs/IMAGE (11).png" alt="" />
+            </div>
+          </div>
+
+          <div
+            class="flex justify-between items-center mt-[100px] bg-white max-w-[1200px] h-[173px] rounded-[16px] border-[0.5px] border-[#E5E5E5] px-[30px] py-[30px]"
+            data-aos="fade-up"
+            data-aos-duration="1000"
+            data-aos-delay="200"
+          >
+            <div class="flex gap-[10px] items-center">
+              <img
+                src="./imgs/Frame (3).svg"
+                alt=""
+                data-aos="zoom-in"
+                data-aos-delay="400"
+              />
+              <div class="flex flex-col gap-[2px]">
+                <p class="text-[#111111] text-[23px] font-[Varela]">
+                  Subscribe to our newsletter
+                </p>
+                <p class="text-[#111111] text-[23px] font-[Varela]">
+                  & get
+                  <span class="text-[#A5C926] text-[23px] font-[Varela]"
+                    >10% discount!</span
+                  >
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex gap-[10px]"
+              data-aos="fade-left"
+              data-aos-delay="600"
+            >
+              <input
+                class="w-[376px] h-[47px] bg-[#F8F8F8] border-[2px] rounded-[24px] border-[#E5E5E5] px-[20px]"
+                type="text"
+              />
+              <div class="w-[121px] h-[47px] bg-[#A5C926] rounded-[24px]"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mt-[100px]">
+        <div class="max-w-[1200px] mx-auto">
+          <div
+            class="flex flex-col gap-[20px] items-center"
+            data-aos="fade-down"
+            data-aos-duration="1000"
+          >
+            <h6 class="text-[#A5C926] text-[13px] font-[OpenSans]">
+              @ElasticThemes
+            </h6>
+            <h1 class="text-[#111111] text-[31px] font-[Varela]">
+              We're on Instagram!
+            </h1>
+          </div>
+
+          <div class="flex justify-between mt-[50px] gap-[10px]">
+            <img
+              src="./imgs/Frame (5).png"
+              alt=""
+              data-aos="zoom-in"
+              data-aos-delay="100"
+            />
+            <img
+              src="./imgs/Frame (6).png"
+              alt=""
+              data-aos="zoom-in"
+              data-aos-delay="200"
+            />
+            <img
+              src="./imgs/IMAGE (13).png"
+              alt=""
+              data-aos="zoom-in"
+              data-aos-delay="300"
+            />
+            <img
+              src="./imgs/Frame (7).png"
+              alt=""
+              data-aos="zoom-in"
+              data-aos-delay="400"
+            />
+            <img
+              src="./imgs/Frame (8).png"
+              alt=""
+              data-aos="zoom-in"
+              data-aos-delay="500"
+            />
+            <img
+              src="./imgs/Frame (9).png"
+              alt=""
+              data-aos="zoom-in"
+              data-aos-delay="600"
+            />
+          </div>
+
+          <div
+            class="flex justify-center mt-[100px]"
+            data-aos="fade-up"
+            data-aos-duration="1000"
+            data-aos-delay="700"
+          >
+            <button
+              class="w-[153px] h-[48px] rounded-[24px] bg-[#A5C926] text-[#FFFFFF] text-[14px] font-[OpenSans] hover:scale-105 transition-transform duration-300"
+            >
+              See More Photos
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="bg-[#A5C926] mt-[100px]">
+        <div class="max-w-[1200px] mx-auto">
+          <div class="flex justify-between items-center h-[100px]">
+            <div>
+              <h1 class="text-[21px] text-white font-[Varela]">ToyStore</h1>
+            </div>
+            <div class="flex gap-[30px]">
+              <a class="text-[14px] text-white font-[Varela]" href="">Home</a>
+              <a class="text-[14px] text-white font-[Varela]" href=""
+                >Catalog</a
+              >
+              <a class="text-[14px] text-white font-[Varela]" href=""
+                >Delivery</a
+              >
+              <a class="text-[14px] text-white font-[Varela]" href="">About</a>
+              <a class="text-[14px] text-white font-[Varela]" href=""
+                >Contacts</a
+              >
+            </div>
+            <div class="flex gap-[10px]">
+              <img class="w-[28px] h-[28px]" src="./imgs/tw.svg" alt="" />
+              <img class="w-[28px] h-[28px]" src="./imgs/fc.svg" alt="" />
+              <img class="w-[28px] h-[28px]" src="./imgs/in.svg" alt="" />
+              <img class="w-[28px] h-[28px]" src="./imgs/pn.svg" alt="" />
+              <img class="w-[28px] h-[28px]" src="./imgs/yu.svg" alt="" />
+            </div>
+          </div>
+          <div class="border-b-[1px] border-[#FFFFFF] w-full mt-[20px]"></div>
+          <div class="flex justify-between items-center mt-[50px ] h-[50px]">
+            <div class="flex gap-[10px]">
+              <p class="text-[#FFFFFF] text-[11px] font-[OpenSans]">
+                Created with love by
+              </p>
+              <p class="text-[#FFFFFF] text-[11px] font-[OpenSans]">
+                Elastic Themes
+              </p>
+            </div>
+            <div class="flex gap-[10px]">
+              <p class="text-[#FFFFFF] text-[11px] font-[OpenSans]">
+                Powered by
+              </p>
+              <p class="text-[#FFFFFF] text-[11px] font-[OpenSans]">Webflow</p>
+              <p class="text-[#FFFFFF] text-[11px] font-[OpenSans]">
+                Style Guide
+              </p>
+              <p class="text-[#FFFFFF] text-[11px] font-[OpenSans]">
+                Licensing
+              </p>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </main>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
